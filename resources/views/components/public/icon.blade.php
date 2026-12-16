@@ -179,6 +179,39 @@
             <path d="m8.5 12-1 9 4.5-2 4.5 2-1-9"></path>
             @break
 
+        @case('lock')
+            <rect x="4" y="10" width="16" height="11" rx="2"></rect>
+            <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+            @break
+
+        @case('eye')
+            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+            @break
+
+        @case('eye-off')
+            <path d="m3 3 18 18"></path>
+            <path d="M10.6 5.1A10.8 10.8 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.1 4.3M6.1 6.1A17.5 17.5 0 0 0 2 12s3.5 7 10 7c1.6 0 3-.4 4.3-1"></path>
+            <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+            @break
+
+        @case('log-out')
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+            <path d="m16 17 5-5-5-5M21 12H9"></path>
+            @break
+
+        @case('layout-dashboard')
+            <rect x="3" y="3" width="7" height="9" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="5" rx="1"></rect>
+            <rect x="14" y="12" width="7" height="9" rx="1"></rect>
+            <rect x="3" y="16" width="7" height="5" rx="1"></rect>
+            @break
+
+        @case('user')
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 21a8 8 0 0 1 16 0"></path>
+            @break
+
         @default
             <circle cx="12" cy="12" r="9"></circle>
             <path d="M12 8h.01M12 11v5"></path>

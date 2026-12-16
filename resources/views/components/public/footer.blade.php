@@ -36,7 +36,7 @@
                     <li><a href="{{ route('public.news.index') }}" class="transition-colors duration-150 hover:text-gold-accent">Pusat Berita &amp; Siaran Pers</a></li>
                     <li><a href="{{ route('public.study-programs') }}" class="transition-colors duration-150 hover:text-gold-accent">Direktori Fakultas &amp; Prodi</a></li>
                     <li><a href="{{ route('public.facilities') }}" class="transition-colors duration-150 hover:text-gold-accent">Informasi Fasilitas Kampus</a></li>
-                    <li><a href="#" title="Panel admin akan tersedia pada tahap berikutnya" class="transition-colors duration-150 hover:text-gold-accent">Panel Admin Portal</a></li>
+                    <li><a href="{{ route('admin.dashboard') }}" class="transition-colors duration-150 hover:text-gold-accent">Panel Admin Portal</a></li>
                 </ul>
             </div>
         </div>

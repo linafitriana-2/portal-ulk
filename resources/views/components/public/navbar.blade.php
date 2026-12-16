@@ -28,7 +28,7 @@
                 <a href="{{ route('public.home') }}#sistem-informasi" class="font-label text-label-md text-light-on-primary-container transition-colors duration-150 hover:text-gold-accent">
                     Portal Akademik
                 </a>
-                <a href="#" title="Panel admin akan tersedia pada tahap berikutnya" class="inline-flex items-center gap-1.5 font-label text-label-md text-gold-accent transition-colors duration-150 hover:text-light-on-primary">
+                <a href="{{ route('login') }}" class="inline-flex items-center gap-1.5 font-label text-label-md text-gold-accent transition-colors duration-150 hover:text-light-on-primary">
                     <x-public.icon name="shield-check" class="h-4 w-4" />
                     Login Admin
                 </a>
