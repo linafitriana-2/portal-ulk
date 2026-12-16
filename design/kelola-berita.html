@@ -1,0 +1,497 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Berita — Universitas Lentera Khatulistiwa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5babf67abe396c13===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#FEC73F',
+        'on-gold-accent': '#261A00',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00152A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A43',
+        'light-on-primary-container': '#E9F1FF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC73F',
+        'light-on-secondary-container': '#261A00',
+        'light-tertiary': '#201100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3B2400',
+        'light-on-tertiary-container': '#FFEEDC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1B1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F5',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E4',
+        'light-on-surface': '#1B1C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#2F3032',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C9E8',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#19324B',
+        'dark-primary-container': '#102A43',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#F5BE37',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#C89600',
+        'dark-on-secondary-container': '#261A00',
+        'dark-tertiary': '#E8C08C',
+        'dark-on-tertiary': '#442B04',
+        'dark-tertiary-container': '#3B2400',
+        'dark-on-tertiary-container': '#FFEEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E4',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1C1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E4',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E4',
+        'dark-inverse-on-surface': '#2F3032',
+        'dark-inverse-primary': '#49607C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Persistent Admin Sidebar (Identical Shell) -->
+    <aside aria-label="Menu Admin" class="w-64 shrink-0 min-h-screen bg-light-primary text-light-on-primary flex flex-col justify-between">
+      <div class="flex flex-col gap-8 p-6">
+        <a href="../dashboard-admin/DashboardAdmin.html" class="flex items-center gap-3">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect width="48" height="48" rx="10" fill="#102A43"></rect>
+            <path d="M24 8L37 14V24C37 31.8 31.4 38.4 24 40.5C16.6 38.4 11 31.8 11 24V14L24 8Z" stroke="#FEC73F" stroke-width="2.2"></path>
+            <path d="M24 14L28 22H20L24 14Z" fill="#FEC73F"></path>
+            <rect x="18" y="25" width="12" height="3" rx="1.5" fill="#FFFFFF"></rect>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-primary leading-tight">Panel Admin</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Lentera Khatulistiwa</span>
+          </div>
+        </a>
+
+        <nav class="flex flex-col gap-1.5">
+          <a href="../dashboard-admin/DashboardAdmin.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="KelolaBerita.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded bg-gold-accent text-on-gold-accent font-label text-label-lg">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">newspaper</span>
+              <span>Kelola Berita</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-light-primary-container text-gold-accent font-label text-label-md tabular-nums">24</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">campaign</span>
+            <span>Pengumuman</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event</span>
+            <span>Agenda Kegiatan Kampus</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            <span>Program Studi</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">group</span>
+            <span>Manajemen Pengguna</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span>Pengaturan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-6 border-t border-light-primary-container flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gold-accent text-on-gold-accent flex items-center justify-center font-title text-title-md shrink-0">RS</div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-title text-title-sm text-light-on-primary">Dr. Ratna Sari, M.Kom.</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Admin Humas</span>
+          </div>
+        </div>
+        <a href="../login-admin/LoginAdmin.html" class="inline-flex items-center gap-2 font-label text-label-md text-light-on-primary-container hover:text-gold-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          Keluar Sesi
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-8 py-4 flex items-center justify-between gap-4">
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-md text-light-primary">Kelola Berita</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Manajemen artikel, status publikasi, dan penyuntingan berita portal</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../daftar-dan-detail-berita/DaftarDanDetailBerita.html" class="inline-flex items-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            Pratinjau Portal
+          </a>
+          <a href="#form-berita" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah Berita Baru</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="p-8 flex flex-col gap-8">
+
+        <!-- 1. Tabel Kelola Berita -->
+        <section aria-label="Tabel Daftar Berita">
+          <!-- COMPONENT: table-interactive -->
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+            <div class="p-5 border-b border-light-outline-variant flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <label class="relative flex items-center w-72">
+                  <span aria-hidden="true" class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-3.5 pointer-events-none">search</span>
+                  <input id="admin-news-search" type="search" placeholder="Cari judul atau penulis..." class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-3.5 py-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                </label>
+                <select aria-label="Filter status berita" id="status-filter" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                  <option value="Semua">Semua Status</option>
+                  <option value="Terbit">Terbit</option>
+                  <option value="Draf">Draf</option>
+                </select>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Menampilkan 1–4 dari 24 berita</span>
+            </div>
+
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" aria-sort="none" class="px-5 py-3.5 text-light-primary"><span data-design-text-token="label-md" class="font-label text-label-md">Judul Berita</span></th>
+                  <th scope="col" class="px-5 py-3.5 text-light-primary"><span data-design-text-token="label-md" class="font-label text-label-md">Kategori</span></th>
+                  <th scope="col" class="px-5 py-3.5 text-light-primary"><span data-design-text-token="label-md" class="font-label text-label-md">Penulis</span></th>
+                  <th scope="col" aria-sort="ascending" class="px-5 py-3.5 text-light-primary"><span data-design-text-token="label-md" class="font-label text-label-md">Tanggal Terbit</span></th>
+                  <th scope="col" class="px-5 py-3.5 text-light-primary"><span data-design-text-token="label-md" class="font-label text-label-md">Status</span></th>
+                  <th scope="col" class="px-5 py-3.5 text-light-primary text-right"><span data-design-text-token="label-md" class="font-label text-label-md">Aksi</span></th>
+                </tr>
+              </thead>
+              <tbody id="admin-news-tbody" class="divide-y divide-light-outline-variant">
+                <tr data-status="Terbit" class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-5 py-4 text-light-on-surface font-medium"><span data-design-text-token="body-md" class="font-body text-body-md">Wisuda Angkatan XXIV Kukuhkan 1.420 Lulusan Unggul</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Akademik</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Biro Humas</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md" class="font-body text-body-md">15 Des 2026</span></td>
+                  <td class="px-5 py-4">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Terbit</span>
+                    </span>
+                  </td>
+                  <td class="px-5 py-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Edit berita" class="edit-row-btn inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-primary hover:bg-light-surface-container-high transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+                      </button>
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Hapus berita" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr data-status="Terbit" class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-5 py-4 text-light-on-surface font-medium"><span data-design-text-token="body-md" class="font-body text-body-md">Peresmian Laboratorium Energi Surya Terpadu Kalimantan</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Riset</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">LPPM</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md" class="font-body text-body-md">12 Des 2026</span></td>
+                  <td class="px-5 py-4">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Terbit</span>
+                    </span>
+                  </td>
+                  <td class="px-5 py-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Edit berita" class="edit-row-btn inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-primary hover:bg-light-surface-container-high transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+                      </button>
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Hapus berita" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr data-status="Draf" class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-5 py-4 text-light-on-surface font-medium"><span data-design-text-token="body-md" class="font-body text-body-md">Panduan Penerimaan Mahasiswa Baru Jalur Prestasi 2027</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Akademik</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Panitia PMB</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md" class="font-body text-body-md">11 Des 2026</span></td>
+                  <td class="px-5 py-4">
+                    <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Draf</span>
+                    </span>
+                  </td>
+                  <td class="px-5 py-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Edit berita" class="edit-row-btn inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-primary hover:bg-light-surface-container-high transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+                      </button>
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Hapus berita" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr data-status="Terbit" class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-5 py-4 text-light-on-surface font-medium"><span data-design-text-token="body-md" class="font-body text-body-md">Program Pertukaran Peneliti Bersama Konsorsium ASEAN</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">Kerjasama</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant"><span data-design-text-token="body-md" class="font-body text-body-md">KUI</span></td>
+                  <td class="px-5 py-4 text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md" class="font-body text-body-md">09 Des 2026</span></td>
+                  <td class="px-5 py-4">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Terbit</span>
+                    </span>
+                  </td>
+                  <td class="px-5 py-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Edit berita" class="edit-row-btn inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-primary hover:bg-light-surface-container-high transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+                      </button>
+                      <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Hapus berita" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="px-5 py-3.5 border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Halaman 1 dari 6</span>
+              <div class="flex items-center gap-2">
+                <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low">Sebelumnya</button>
+                <button type="button" class="px-3 py-1.5 rounded bg-light-primary font-label text-label-md text-light-on-primary">1</button>
+                <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low">2</button>
+                <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low">Berikutnya</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Form Kelola Berita -->
+        <section id="form-berita" aria-label="Formulir Tambah atau Sunting Berita" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 flex flex-col gap-6">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-headline-sm text-light-primary">Formulir Tambah / Sunting Berita</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Lengkapi metadata dan isi berita sebelum dipublikasikan ke beranda portal.</p>
+            </div>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-gold-accent text-on-gold-accent font-label text-label-md">Mode Editor</span>
+          </div>
+
+          <form class="grid grid-cols-12 gap-6">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="col-span-8 flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Judul Berita</span>
+              <input id="form-title" type="text" placeholder="Contoh: Universitas Lentera Khatulistiwa Raih Akreditasi Unggul" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Kategori</span>
+              <select id="form-category" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option>Akademik</option>
+                <option>Riset</option>
+                <option>Kerjasama</option>
+                <option>Kemahasiswaan</option>
+              </select>
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Tanggal Terbit</span>
+              <input type="date" value="2026-12-16" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Penulis / Unit</span>
+              <input id="form-author" type="text" value="Biro Humas &amp; Protokoler" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Status Publikasi</span>
+              <select class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option>Terbit</option>
+                <option>Draf</option>
+                <option>Arsip</option>
+              </select>
+            </label>
+
+            <label class="col-span-12 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Ringkasan Singkat</span>
+              <input type="text" placeholder="Ringkasan dua kalimat yang tampil pada kartu berita di beranda..." class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="col-span-12 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Isi Berita Lengkap</span>
+              <textarea rows="5" placeholder="Tulis naskah berita lengkap sesuai kaidah jurnalistik resmi universitas..." class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+            </label>
+
+            <div class="col-span-12 pt-4 border-t border-light-outline-variant flex items-center justify-end gap-3">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Simpan Draf</span>
+              </button>
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Simpan &amp; Terbitkan</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('admin-news-search');
+      var statusFilter = document.getElementById('status-filter');
+      var rows = document.querySelectorAll('#admin-news-tbody tr');
+
+      function filterRows() {
+        var q = searchInput.value.toLowerCase().trim();
+        var st = statusFilter.value;
+        rows.forEach(function (row) {
+          var text = row.textContent.toLowerCase();
+          var rowSt = row.getAttribute('data-status');
+          var okText = !q || text.indexOf(q) !== -1;
+          var okSt = st === 'Semua' || rowSt === st;
+          if (okText && okSt) {
+            row.removeAttribute('hidden');
+          } else {
+            row.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      searchInput.addEventListener('input', filterRows);
+      statusFilter.addEventListener('change', filterRows);
+
+      document.querySelectorAll('.edit-row-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var row = btn.closest('tr');
+          var cells = row.querySelectorAll('td');
+          document.getElementById('form-title').value = cells[0].textContent.trim();
+          document.getElementById('form-category').value = cells[1].textContent.trim();
+          document.getElementById('form-author').value = cells[2].textContent.trim();
+          document.getElementById('form-berita').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
