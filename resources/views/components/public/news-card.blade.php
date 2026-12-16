@@ -2,7 +2,7 @@
 
 <article class="group flex h-full flex-col overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm transition-all duration-150 hover:border-light-primary hover:shadow-md">
     <a href="{{ route('public.news.show', $article['slug']) }}" class="block overflow-hidden bg-light-surface-container">
-        <img src="{{ asset($article['image']) }}"
+        <img src="{{ $article['image'] }}"
              alt="{{ $article['title'] }}"
              class="h-48 w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
              @if ($eager) fetchpriority="high" @else loading="lazy" @endif>

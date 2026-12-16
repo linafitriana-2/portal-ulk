@@ -34,7 +34,7 @@
                     </div>
 
                     <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
-                        <img src="{{ asset($event['poster']) }}"
+                        <img src="{{ $event['poster'] }}"
                              alt="Poster {{ $event['title'] }}"
                              class="h-64 w-full object-cover sm:h-96"
                              fetchpriority="high">

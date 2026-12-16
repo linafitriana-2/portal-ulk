@@ -2,10 +2,24 @@
 
 namespace Tests\Feature;
 
+use Database\Seeders\DatabaseSeeder;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class PublicPortalTest extends TestCase
 {
+    use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        config()->set('portal.admin.email', 'admin@example.test');
+        config()->set('portal.admin.password', 'Rahasia123!');
+
+        $this->seed(DatabaseSeeder::class);
+    }
+
     public function test_all_public_pages_return_successful_responses(): void
     {
         $pages = [

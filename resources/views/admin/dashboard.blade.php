@@ -81,6 +81,28 @@
                 </div>
 
                 <div class="flex flex-col gap-3">
+                    @can('viewAny', App\Models\Post::class)
+                        <a href="{{ route('admin.news.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="newspaper" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Kelola Berita</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Tulis dan terbitkan berita kampus</span>
+                            </span>
+                        </a>
+
+                        <a href="{{ route('admin.announcements.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="megaphone" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Pengumuman</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Kelola informasi resmi kampus</span>
+                            </span>
+                        </a>
+                    @endcan
+
                     @can('viewAny', App\Models\User::class)
                         <a href="{{ route('admin.users.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
                             <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
@@ -101,6 +123,78 @@
                             <span class="flex flex-col">
                                 <span class="font-title text-title-sm text-light-primary">Agenda Kegiatan Kampus</span>
                                 <span class="font-body text-body-sm text-light-on-surface-variant">Kelola agenda dan status tampil</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\HeroSlide::class)
+                        <a href="{{ route('admin.hero-slides.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="image" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Hero Slider</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Atur sorotan utama beranda</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\Page::class)
+                        <a href="{{ route('admin.pages.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="file-text" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Halaman Statis</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Sambutan, visi-misi, dan profil</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\StudyProgram::class)
+                        <a href="{{ route('admin.study-programs.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="graduation-cap" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Program Studi</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Kelola fakultas dan program studi</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\Facility::class)
+                        <a href="{{ route('admin.facilities.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="building" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Fasilitas</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Sarana dan prasarana kampus</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\Testimonial::class)
+                        <a href="{{ route('admin.testimonials.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="quote" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Testimoni</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Kutipan alumni dan mahasiswa</span>
+                            </span>
+                        </a>
+                    @endcan
+
+                    @can('viewAny', App\Models\SiteLink::class)
+                        <a href="{{ route('admin.site-links.index') }}" class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-primary">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-light-surface-container-low text-light-primary">
+                                <x-public.icon name="link" class="h-5 w-5" />
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-sm text-light-primary">Tautan Footer</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">Sistem informasi dan layanan</span>
                             </span>
                         </a>
                     @endcan

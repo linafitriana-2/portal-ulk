@@ -4,27 +4,35 @@
 
 @section('content')
     <div class="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-        <header class="flex flex-col gap-2 border-b border-light-outline-variant pb-5">
-            <span class="font-label text-label-md uppercase tracking-[0.14em] text-light-secondary">Administrasi</span>
-            <h1 class="font-headline text-headline-md text-light-primary">Manajemen Pengguna</h1>
-            <p class="font-body text-body-md text-light-on-surface-variant">
-                Daftar akun admin dan editor yang memiliki akses ke panel administrasi portal.
-            </p>
-        </header>
+        <x-admin.page-header
+            eyebrow="Administrasi"
+            title="Manajemen Pengguna"
+            description="Kelola akun admin dan editor yang memiliki akses ke panel administrasi portal."
+        >
+            <a href="{{ route('admin.users.create') }}" class="inline-flex items-center gap-2 rounded bg-light-primary px-4 py-2.5 font-label text-label-lg text-light-on-primary transition-colors duration-150 hover:bg-light-primary-container">
+                <x-public.icon name="plus" class="h-4 w-4" />
+                Tambah Pengguna
+            </a>
+        </x-admin.page-header>
+
+        <x-admin.flash />
 
         <section class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+            <x-admin.search-form :action="route('admin.users.index')" :search="$search" placeholder="Cari nama atau email..." />
+
             <div class="overflow-x-auto">
-                <table class="w-full min-w-[640px] border-collapse text-left">
+                <table class="w-full min-w-[760px] border-collapse text-left">
                     <thead class="bg-light-surface-container-low">
                         <tr class="font-label text-label-md uppercase tracking-wide text-light-on-surface-variant">
                             <th scope="col" class="px-5 py-3.5">Nama</th>
                             <th scope="col" class="px-5 py-3.5">Email</th>
                             <th scope="col" class="px-5 py-3.5">Peran</th>
                             <th scope="col" class="px-5 py-3.5">Terdaftar</th>
+                            <th scope="col" class="px-5 py-3.5 text-right">Aksi</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-light-outline-variant font-body text-body-md text-light-on-surface">
-                        @foreach ($users as $user)
+                        @forelse ($users as $user)
                             <tr class="transition-colors duration-150 hover:bg-light-surface-container-low/60">
                                 <td class="px-5 py-4">
                                     <div class="flex items-center gap-3">
@@ -41,8 +49,28 @@
                                     </span>
                                 </td>
                                 <td class="px-5 py-4 text-light-on-surface-variant tabular-nums">{{ $user->created_at?->format('j M Y') }}</td>
+                                <td class="px-5 py-4">
+                                    <div class="flex items-center justify-end gap-2">
+                                        <a href="{{ route('admin.users.edit', $user) }}" aria-label="Edit pengguna {{ $user->name }}" class="inline-flex h-9 w-9 items-center justify-center rounded bg-light-surface-container-low text-light-primary transition-colors duration-150 hover:bg-light-surface-container-high">
+                                            <x-public.icon name="pencil" class="h-4 w-4" />
+                                        </a>
+                                        @if (! $user->is(auth()->user()))
+                                            <form method="POST" action="{{ route('admin.users.destroy', $user) }}" onsubmit="return confirm('Hapus pengguna ini?');">
+                                                @csrf
+                                                @method('DELETE')
+                                                <button type="submit" aria-label="Hapus pengguna {{ $user->name }}" class="inline-flex h-9 w-9 items-center justify-center rounded bg-light-error-container text-light-on-error-container transition-colors duration-150 hover:bg-light-error hover:text-light-on-error">
+                                                    <x-public.icon name="trash" class="h-4 w-4" />
+                                                </button>
+                                            </form>
+                                        @endif
+                                    </div>
+                                </td>
                             </tr>
-                        @endforeach
+                        @empty
+                            <tr>
+                                <td colspan="5" class="px-5 py-10 text-center text-light-on-surface-variant">Belum ada pengguna yang sesuai.</td>
+                            </tr>
+                        @endforelse
                     </tbody>
                 </table>
             </div>

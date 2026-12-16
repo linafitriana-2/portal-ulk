@@ -14,6 +14,11 @@ class Page extends Model
     /** @use HasFactory<PageFactory> */
     use HasFactory;
 
+    public function getRouteKeyName(): string
+    {
+        return 'slug';
+    }
+
     public function scopePublished(Builder $query): Builder
     {
         return $query->where('is_published', true);

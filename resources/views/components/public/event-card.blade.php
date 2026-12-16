@@ -3,7 +3,7 @@
 <article class="group flex h-full flex-col overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm transition-all duration-150 hover:border-light-primary hover:shadow-md">
     @if ($showPoster)
         <a href="{{ route('public.events.show', $event['slug']) }}" class="block overflow-hidden bg-light-surface-container">
-            <img src="{{ asset($event['poster']) }}"
+            <img src="{{ $event['poster'] }}"
                  alt="Poster {{ $event['title'] }}"
                  class="h-44 w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
                  loading="lazy">

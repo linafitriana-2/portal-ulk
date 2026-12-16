@@ -5,6 +5,7 @@
 
 @section('content')
     {{-- Hero Slider --}}
+    @if (count($heroSlides))
     <section aria-label="Sorotan Utama Kampus"
              class="relative overflow-hidden bg-light-primary"
              x-data="heroSlider({{ count($heroSlides) }})"
@@ -16,7 +17,7 @@
                      x-transition.opacity.duration.500ms
                      @if ($index > 0) x-cloak @endif
                      class="relative flex min-h-[580px] items-center sm:min-h-[520px]">
-                    <img src="{{ asset($slide['image']) }}"
+                    <img src="{{ $slide['image'] }}"
                          alt="Ilustrasi {{ $slide['title'] }}"
                          class="absolute inset-0 h-full w-full object-cover"
                          @if ($index === 0) fetchpriority="high" @else loading="lazy" @endif>
@@ -25,10 +26,12 @@
 
                     <div class="relative z-10 mx-auto w-full max-w-7xl px-4 pb-28 pt-12 sm:px-6 sm:pb-24 sm:pt-16 lg:px-8">
                         <div class="flex max-w-3xl flex-col gap-5">
-                            <span class="inline-flex w-fit items-center gap-2 rounded-full bg-gold-accent px-3 py-1 font-label text-label-md text-on-gold-accent">
-                                <x-public.icon name="sparkles" class="h-4 w-4" />
-                                {{ $slide['badge'] }}
-                            </span>
+                            @if (filled($slide['badge']))
+                                <span class="inline-flex w-fit items-center gap-2 rounded-full bg-gold-accent px-3 py-1 font-label text-label-md text-on-gold-accent">
+                                    <x-public.icon name="sparkles" class="h-4 w-4" />
+                                    {{ $slide['badge'] }}
+                                </span>
+                            @endif
 
                             @if ($loop->first)
                                 <h1 class="text-shadow-hero text-balance font-headline text-display-lg-mobile text-light-on-primary sm:text-display-lg">
@@ -49,9 +52,11 @@
                                     {{ $slide['primary_label'] }}
                                     <x-public.icon name="arrow-right" class="h-4 w-4" />
                                 </a>
-                                <a href="{{ $slide['secondary_url'] }}" class="inline-flex items-center justify-center gap-2 rounded border border-light-on-primary/40 px-5 py-3 font-label text-label-lg text-light-on-primary transition-colors duration-150 hover:bg-light-primary-container sm:px-6">
-                                    {{ $slide['secondary_label'] }}
-                                </a>
+                                @if (filled($slide['secondary_label']) && filled($slide['secondary_url']))
+                                    <a href="{{ $slide['secondary_url'] }}" class="inline-flex items-center justify-center gap-2 rounded border border-light-on-primary/40 px-5 py-3 font-label text-label-lg text-light-on-primary transition-colors duration-150 hover:bg-light-primary-container sm:px-6">
+                                        {{ $slide['secondary_label'] }}
+                                    </a>
+                                @endif
                             </div>
                         </div>
                     </div>
@@ -82,13 +87,29 @@
             </div>
         </div>
     </section>
+    @else
+        <section aria-label="Sorotan Utama Kampus" class="bg-light-primary py-20">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex max-w-3xl flex-col gap-4">
+                    <span class="inline-flex w-fit items-center gap-2 rounded-full bg-gold-accent px-3 py-1 font-label text-label-md text-on-gold-accent">
+                        <x-public.icon name="sparkles" class="h-4 w-4" />
+                        {{ $institution['accreditation'] }}
+                    </span>
+                    <h1 class="text-balance font-headline text-display-lg-mobile text-light-on-primary sm:text-display-lg">
+                        {{ $institution['name'] }}
+                    </h1>
+                    <p class="font-body text-body-lg text-light-on-primary-container">{{ $institution['tagline'] }}</p>
+                </div>
+            </div>
+        </section>
+    @endif
 
     {{-- Sambutan Pimpinan --}}
     <section class="border-b border-light-outline-variant bg-light-surface-container-lowest py-16">
         <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div class="lg:col-span-4">
                 <div class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
-                    <img src="{{ asset($rector['image']) }}"
+                    <img src="{{ $rector['image'] }}"
                          alt="{{ $rector['name'] }}, {{ $rector['role'] }}"
                          class="h-96 w-full object-cover object-top"
                          loading="lazy">
@@ -266,8 +287,8 @@
 
             <div class="lg:col-span-6">
                 <div class="overflow-hidden rounded-md border border-light-outline-variant shadow-sm">
-                    <img src="{{ asset('images/facility-library.svg') }}"
-                         alt="Perpustakaan Pusat Universitas Lentera Khatulistiwa"
+                    <img src="{{ $facilityImage }}"
+                         alt="Fasilitas Universitas Lentera Khatulistiwa"
                          class="h-80 w-full object-cover sm:h-[420px]"
                          loading="lazy">
                 </div>
@@ -294,9 +315,13 @@
                         </div>
 
                         <div class="flex items-center gap-4 border-t border-light-outline-variant pt-4">
-                            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full font-title text-title-md {{ $testimonial['accent'] === 'gold' ? 'bg-gold-accent text-on-gold-accent' : 'bg-light-primary text-light-on-primary' }}">
-                                {{ $testimonial['initials'] }}
-                            </div>
+                            @if ($testimonial['photo'])
+                                <img src="{{ $testimonial['photo'] }}" alt="{{ $testimonial['name'] }}" class="h-11 w-11 shrink-0 rounded-full object-cover" loading="lazy">
+                            @else
+                                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full font-title text-title-md {{ $testimonial['accent'] === 'gold' ? 'bg-gold-accent text-on-gold-accent' : 'bg-light-primary text-light-on-primary' }}">
+                                    {{ $testimonial['initials'] }}
+                                </div>
+                            @endif
                             <div class="flex flex-col">
                                 <span class="font-title text-title-md text-light-primary">{{ $testimonial['name'] }}</span>
                                 <span class="font-body text-body-sm text-light-on-surface-variant">{{ $testimonial['meta'] }}</span>

@@ -42,31 +42,75 @@
                     </button>
                 </div>
 
-                <nav class="flex flex-col gap-1.5" aria-label="Navigasi Panel Admin">
-                    <a href="{{ route('admin.dashboard') }}"
-                       @if (request()->routeIs('admin.dashboard')) aria-current="page" @endif
-                       class="flex items-center gap-3 rounded px-3.5 py-2.5 font-label text-label-lg transition-colors duration-150 {{ request()->routeIs('admin.dashboard') ? 'bg-gold-accent text-on-gold-accent' : 'text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary' }}">
+                @php
+                    $navLinkClass = fn (string $pattern): string => request()->routeIs($pattern)
+                        ? 'flex items-center gap-3 rounded px-3.5 py-2.5 font-label text-label-lg transition-colors duration-150 bg-gold-accent text-on-gold-accent'
+                        : 'flex items-center gap-3 rounded px-3.5 py-2.5 font-label text-label-lg transition-colors duration-150 text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary';
+                    $navGroupClass = 'px-3.5 pt-3 pb-1 font-label text-label-sm uppercase tracking-[0.16em] text-light-on-primary-container/70';
+                @endphp
+
+                <nav class="flex flex-col gap-1" aria-label="Navigasi Panel Admin">
+                    <a href="{{ route('admin.dashboard') }}" @if (request()->routeIs('admin.dashboard')) aria-current="page" @endif class="{{ $navLinkClass('admin.dashboard') }}">
                         <x-public.icon name="layout-dashboard" class="h-5 w-5" />
                         <span>Dashboard</span>
                     </a>
 
+                    <span class="{{ $navGroupClass }}">Konten</span>
+
+                    @can('viewAny', App\Models\Post::class)
+                        <a href="{{ route('admin.news.index') }}" @if (request()->routeIs('admin.news.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.news.*') }}">
+                            <x-public.icon name="newspaper" class="h-5 w-5" />
+                            <span>Kelola Berita</span>
+                        </a>
+                        <a href="{{ route('admin.announcements.index') }}" @if (request()->routeIs('admin.announcements.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.announcements.*') }}">
+                            <x-public.icon name="megaphone" class="h-5 w-5" />
+                            <span>Pengumuman</span>
+                        </a>
+                    @endcan
+
                     @can('viewAny', App\Models\CampusEvent::class)
-                        <a href="{{ route('admin.campus-events.index') }}"
-                           @if (request()->routeIs('admin.campus-events.*')) aria-current="page" @endif
-                           class="flex items-center gap-3 rounded px-3.5 py-2.5 font-label text-label-lg transition-colors duration-150 {{ request()->routeIs('admin.campus-events.*') ? 'bg-gold-accent text-on-gold-accent' : 'text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary' }}">
+                        <a href="{{ route('admin.campus-events.index') }}" @if (request()->routeIs('admin.campus-events.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.campus-events.*') }}">
                             <x-public.icon name="calendar" class="h-5 w-5" />
                             <span>Agenda Kegiatan Kampus</span>
                         </a>
                     @endcan
 
-                    @can('viewAny', App\Models\User::class)
-                        <a href="{{ route('admin.users.index') }}"
-                           @if (request()->routeIs('admin.users.*')) aria-current="page" @endif
-                           class="flex items-center gap-3 rounded px-3.5 py-2.5 font-label text-label-lg transition-colors duration-150 {{ request()->routeIs('admin.users.*') ? 'bg-gold-accent text-on-gold-accent' : 'text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary' }}">
+                    @if (auth()->user()?->isAdmin())
+                        <a href="{{ route('admin.hero-slides.index') }}" @if (request()->routeIs('admin.hero-slides.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.hero-slides.*') }}">
+                            <x-public.icon name="image" class="h-5 w-5" />
+                            <span>Hero Slider</span>
+                        </a>
+                        <a href="{{ route('admin.pages.index') }}" @if (request()->routeIs('admin.pages.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.pages.*') }}">
+                            <x-public.icon name="file-text" class="h-5 w-5" />
+                            <span>Profil, Sambutan &amp; Visi-Misi</span>
+                        </a>
+
+                        <span class="{{ $navGroupClass }}">Institusi</span>
+
+                        <a href="{{ route('admin.study-programs.index') }}" @if (request()->routeIs('admin.study-programs.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.study-programs.*') }}">
+                            <x-public.icon name="graduation-cap" class="h-5 w-5" />
+                            <span>Program Studi</span>
+                        </a>
+                        <a href="{{ route('admin.facilities.index') }}" @if (request()->routeIs('admin.facilities.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.facilities.*') }}">
+                            <x-public.icon name="building" class="h-5 w-5" />
+                            <span>Fasilitas</span>
+                        </a>
+                        <a href="{{ route('admin.testimonials.index') }}" @if (request()->routeIs('admin.testimonials.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.testimonials.*') }}">
+                            <x-public.icon name="quote" class="h-5 w-5" />
+                            <span>Testimoni</span>
+                        </a>
+                        <a href="{{ route('admin.site-links.index') }}" @if (request()->routeIs('admin.site-links.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.site-links.*') }}">
+                            <x-public.icon name="link" class="h-5 w-5" />
+                            <span>Tautan Situs</span>
+                        </a>
+
+                        <span class="{{ $navGroupClass }}">Administrasi</span>
+
+                        <a href="{{ route('admin.users.index') }}" @if (request()->routeIs('admin.users.*')) aria-current="page" @endif class="{{ $navLinkClass('admin.users.*') }}">
                             <x-public.icon name="users" class="h-5 w-5" />
                             <span>Manajemen Pengguna</span>
                         </a>
-                    @endcan
+                    @endif
                 </nav>
             </div>
 

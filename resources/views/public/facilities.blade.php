@@ -16,11 +16,11 @@
 
     <section class="bg-light-surface py-16">
         <div class="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
-            @foreach ($facilities as $facility)
+            @forelse ($facilities as $facility)
                 @if ($loop->first)
                     <article class="grid overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm md:col-span-2 lg:grid-cols-2">
                         <div class="bg-light-surface-container">
-                            <img src="{{ asset($facility['image']) }}"
+                            <img src="{{ $facility['image'] }}"
                                  alt="{{ $facility['name'] }}"
                                  class="h-64 w-full object-cover lg:h-full lg:min-h-[360px]"
                                  loading="lazy">
@@ -47,7 +47,7 @@
                 @else
                     <article class="flex h-full flex-col overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
                         <div class="bg-light-surface-container">
-                            <img src="{{ asset($facility['image']) }}"
+                            <img src="{{ $facility['image'] }}"
                                  alt="{{ $facility['name'] }}"
                                  class="h-52 w-full object-cover"
                                  loading="lazy">
@@ -71,7 +71,17 @@
                         </div>
                     </article>
                 @endif
-            @endforeach
+            @empty
+                <div class="flex flex-col items-center gap-4 rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-lowest px-6 py-14 text-center md:col-span-2">
+                    <span class="flex h-14 w-14 items-center justify-center rounded-full bg-light-surface-container-low text-light-primary">
+                        <x-public.icon name="building" class="h-6 w-6" />
+                    </span>
+                    <div class="flex flex-col gap-1">
+                        <h2 class="font-headline text-headline-sm text-light-primary">Belum ada fasilitas</h2>
+                        <p class="max-w-md font-body text-body-md text-light-on-surface-variant">Informasi fasilitas kampus aktif akan tampil di halaman ini setelah ditambahkan oleh administrator.</p>
+                    </div>
+                </div>
+            @endforelse
         </div>
     </section>
 @endsection

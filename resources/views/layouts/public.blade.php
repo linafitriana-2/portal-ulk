@@ -20,7 +20,7 @@
             @yield('content')
         </main>
 
-        <x-public.footer :institution="$institution" />
+        <x-public.footer :institution="$institution" :link-groups="$linkGroups ?? []" />
     </div>
 
     @stack('scripts')

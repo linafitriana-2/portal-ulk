@@ -39,7 +39,7 @@
                     </div>
 
                     <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
-                        <img src="{{ asset($article['image']) }}"
+                        <img src="{{ $article['image'] }}"
                              alt="{{ $article['title'] }}"
                              class="h-64 w-full object-cover sm:h-80"
                              fetchpriority="high">
@@ -70,7 +70,7 @@
                     @foreach ($relatedNews as $related)
                         <article class="group grid grid-cols-12 gap-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-3 shadow-sm transition-all duration-150 hover:border-light-primary hover:shadow-md">
                             <a href="{{ route('public.news.show', $related['slug']) }}" class="col-span-4 overflow-hidden rounded bg-light-surface-container">
-                                <img src="{{ asset($related['image']) }}"
+                                <img src="{{ $related['image'] }}"
                                      alt="{{ $related['title'] }}"
                                      class="h-full min-h-24 w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                                      loading="lazy">
