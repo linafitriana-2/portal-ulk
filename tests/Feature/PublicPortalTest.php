@@ -70,6 +70,14 @@ class PublicPortalTest extends TestCase
             ->assertDontSee('Wisuda Angkatan XXIV Kukuhkan 1.420 Lulusan Unggul');
     }
 
+    public function test_news_search_is_case_insensitive(): void
+    {
+        $this->get(route('public.news.index', ['q' => 'ROBOTIKA']))
+            ->assertOk()
+            ->assertSee('Tim Robotika Khatulistiwa Raih Juara Kontes Nasional')
+            ->assertDontSee('Wisuda Angkatan XXIV Kukuhkan 1.420 Lulusan Unggul');
+    }
+
     public function test_news_category_filter_filters_results(): void
     {
         $this->get(route('public.news.index', ['kategori' => 'Riset']))

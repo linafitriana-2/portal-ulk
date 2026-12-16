@@ -382,6 +382,38 @@ class AdminContentManagementTest extends TestCase
         $this->assertTrue(Hash::check('Rahasia123!', $editor->password));
     }
 
+    public function test_admin_user_email_is_stored_in_lowercase(): void
+    {
+        $admin = User::factory()->admin()->create();
+
+        $this->actingAs($admin)
+            ->post(route('admin.users.store'), [
+                'name' => 'Editor Kapital',
+                'email' => '  Editor.Kapital@Example.TEST ',
+                'role' => User::ROLE_EDITOR,
+                'password' => 'Rahasia123!',
+            ])
+            ->assertRedirect(route('admin.users.index'));
+
+        $this->assertDatabaseHas('users', [
+            'name' => 'Editor Kapital',
+            'email' => 'editor.kapital@example.test',
+        ]);
+
+        $this->actingAs($admin)
+            ->put(route('admin.users.update', User::query()->where('email', 'editor.kapital@example.test')->firstOrFail()), [
+                'name' => 'Editor Kapital Diperbarui',
+                'email' => 'Editor.Kapital.Baru@Example.TEST',
+                'role' => User::ROLE_EDITOR,
+            ])
+            ->assertRedirect(route('admin.users.index'));
+
+        $this->assertDatabaseHas('users', [
+            'name' => 'Editor Kapital Diperbarui',
+            'email' => 'editor.kapital.baru@example.test',
+        ]);
+    }
+
     public function test_public_pages_render_database_content_and_hide_inactive_records(): void
     {
         Page::factory()->create([

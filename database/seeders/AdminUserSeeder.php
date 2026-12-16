@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Str;
 
 class AdminUserSeeder extends Seeder
 {
@@ -17,6 +18,8 @@ class AdminUserSeeder extends Seeder
 
             return;
         }
+
+        $email = Str::lower(trim($email));
 
         User::query()->updateOrCreate(
             ['email' => $email],

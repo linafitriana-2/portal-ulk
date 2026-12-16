@@ -46,6 +46,21 @@ class AuthAndAuthorizationTest extends TestCase
             ->assertSee('Dashboard Portal');
     }
 
+    public function test_login_email_is_case_insensitive(): void
+    {
+        $admin = User::factory()->admin()->create([
+            'email' => 'admin@example.test',
+            'password' => 'Rahasia123!',
+        ]);
+
+        $this->post(route('login.store'), [
+            'email' => 'Admin@Example.TEST',
+            'password' => 'Rahasia123!',
+        ])->assertRedirect(route('admin.dashboard'));
+
+        $this->assertAuthenticatedAs($admin);
+    }
+
     public function test_login_fails_with_invalid_credentials(): void
     {
         User::factory()->admin()->create([
