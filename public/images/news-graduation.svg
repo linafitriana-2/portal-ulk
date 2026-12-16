@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustrasi kampus Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11324E"/>
+      <stop offset="1" stop-color="#00152A"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  
+    <circle cx="960" cy="130" r="140" fill="#FEC73F" opacity="0.18"/>
+    <circle cx="960" cy="130" r="86" fill="#FEC73F" opacity="0.3"/>
+    <g transform="translate(700 145) rotate(-8)">
+      <path d="M0 80 190 0l190 80-190 78L0 80Z" fill="#FEC73F"/>
+      <path d="M70 116v84c72 44 168 44 240 0v-84l-120 50-120-50Z" fill="#D9A62F"/>
+      <path d="M380 80v128" stroke="#FEC73F" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="380" cy="212" r="14" fill="#FEC73F"/>
+    </g>
+    <g transform="translate(135 280)">
+      <rect x="0" y="0" width="410" height="280" rx="14" fill="#0B2842" stroke="#B0C9E8" stroke-opacity="0.22" stroke-width="2"/>
+      <rect x="40" y="44" width="330" height="20" rx="10" fill="#FEC73F" opacity="0.9"/>
+      <rect x="40" y="92" width="220" height="14" rx="7" fill="#B0C9E8" opacity="0.55"/>
+      <rect x="40" y="126" width="280" height="14" rx="7" fill="#B0C9E8" opacity="0.32"/>
+      <circle cx="70" cy="204" r="30" fill="#FEC73F" opacity="0.9"/>
+      <path d="M56 204l10 10 18-20" fill="none" stroke="#00152A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="120" y="190" width="250" height="14" rx="7" fill="#B0C9E8" opacity="0.45"/>
+      <rect x="120" y="220" width="180" height="14" rx="7" fill="#B0C9E8" opacity="0.25"/>
+    </g>
+    <g fill="#FEC73F" opacity="0.85">
+      <circle cx="640" cy="110" r="6"/><circle cx="700" cy="80" r="4"/><circle cx="670" cy="480" r="5"/>
+      <rect x="640" y="160" width="12" height="12" rx="3" transform="rotate(20 640 160)"/>
+      <rect x="760" y="510" width="10" height="10" rx="3" transform="rotate(-18 760 510)"/>
+    </g>
+    <path d="M0 620C220 570 420 610 640 626C850 640 1010 590 1200 604V675H0Z" fill="#031A2E"/>
+  
+  <g opacity="0.88">
+    <circle cx="76" cy="66" r="24" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+    <path d="M64 66l12-6 12 6-12 6-12-6Z" fill="#FEC73F"/>
+    <path d="M68 70v7c5 4 11 4 16 0v-7" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="112" y="62" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">UNIVERSITAS LENTERA KHATULISTIWA</text>
+    <text x="112" y="82" fill="#FEC73F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">AKADEMIK · WISUDA</text>
+  </g>
+</svg>

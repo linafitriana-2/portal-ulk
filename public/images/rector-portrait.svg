@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Ilustrasi potret pimpinan Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9F1FF"/>
+      <stop offset="1" stop-color="#CBD9E8"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#00152A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <circle cx="500" cy="120" r="150" fill="#FEC73F" opacity="0.22"/>
+  <circle cx="90" cy="620" r="170" fill="#00152A" opacity="0.07"/>
+  <path d="M0 650C130 590 240 610 360 640C460 665 530 630 600 610V720H0Z" fill="#B6C9DA" opacity="0.65"/>
+  <ellipse cx="300" cy="606" rx="214" ry="164" fill="url(#suit)"/>
+  <path d="M252 440L300 540L348 440Z" fill="#F4F3F5"/>
+  <path d="M300 465L277 540L300 620L323 540Z" fill="#FEC73F"/>
+  <path d="M214 476C169 510 145 575 143 650H224C216 584 220 528 238 496Z" fill="#123451"/>
+  <path d="M386 476C431 510 455 575 457 650H376C384 584 380 528 362 496Z" fill="#123451"/>
+  <rect x="267" y="376" width="66" height="92" rx="26" fill="#D9A57F"/>
+  <path d="M267 406c18 16 48 16 66 0v-24h-66Z" fill="#B77E5E" opacity="0.55"/>
+  <ellipse cx="300" cy="286" rx="86" ry="106" fill="#E1B08A"/>
+  <path d="M212 280c-4-78 44-132 98-132 58 0 98 44 90 126-18-16-38-28-66-32-38 34-84 34-122 38Z" fill="#29313A"/>
+  <path d="M232 264c-12-46 14-88 58-98-32 18-40 46-42 76Z" fill="#3A444F"/>
+  <path d="M250 302c12-10 28-12 42-4M350 302c-12-10-28-12-42-4" fill="none" stroke="#4A3930" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="274" cy="318" r="6" fill="#2B2522"/>
+  <circle cx="326" cy="318" r="6" fill="#2B2522"/>
+  <path d="M300 324v30" stroke="#C48B68" stroke-width="5" stroke-linecap="round"/>
+  <path d="M276 372c14 12 34 12 48 0" fill="none" stroke="#8C5543" stroke-width="5" stroke-linecap="round"/>
+  <path d="M218 304c0-6 5-10 10-8M382 304c0-6-5-10-10-8" fill="none" stroke="#4A3930" stroke-width="4" stroke-linecap="round"/>
+  <rect x="424" y="566" width="128" height="54" rx="10" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+  <text x="488" y="590" text-anchor="middle" fill="#FEC73F" font-family="Georgia, serif" font-size="17" font-weight="700">ULK</text>
+  <text x="488" y="608" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.5">REKTORAT</text>
+</svg>

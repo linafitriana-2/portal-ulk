@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustrasi kampus Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E4A52"/>
+      <stop offset="1" stop-color="#0A2737"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  
+    <circle cx="980" cy="140" r="170" fill="#7FC8BE" opacity="0.14"/>
+    <g transform="translate(180 170)">
+      <rect x="0" y="0" width="400" height="320" rx="28" fill="#0B3440" stroke="#7FC8BE" stroke-opacity="0.35" stroke-width="3"/>
+      <rect x="162" y="50" width="76" height="220" rx="16" fill="#7FC8BE"/>
+      <rect x="90" y="122" width="220" height="76" rx="16" fill="#7FC8BE"/>
+      <path d="M42 274h56l26-56 36 112 30-78 20 22h190" fill="none" stroke="#FEC73F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(690 190)">
+      <path d="M140 280C92 214 18 164 18 90C18 42 58 6 106 6C144 6 170 28 184 58C198 28 224 6 262 6C310 6 350 42 350 90C350 164 276 214 228 280Z" fill="#F0B38F"/>
+      <path d="M104 124h58l28-46 40 96 28-50h56" fill="none" stroke="#00152A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M0 616C230 570 430 606 650 622C850 636 1030 592 1200 604V675H0Z" fill="#061E2A"/>
+    <g><rect x="80" y="574" width="272" height="34" rx="17" fill="#FEC73F"/>
+    <text x="101" y="597" fill="#00152A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">LAYANAN KESEHATAN DASAR</text></g>
+  
+  <g opacity="0.88">
+    <circle cx="76" cy="66" r="24" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+    <path d="M64 66l12-6 12 6-12 6-12-6Z" fill="#FEC73F"/>
+    <path d="M68 70v7c5 4 11 4 16 0v-7" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="112" y="62" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">UNIVERSITAS LENTERA KHATULISTIWA</text>
+    <text x="112" y="82" fill="#FEC73F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">KLINIK & KONSELING</text>
+  </g>
+</svg>

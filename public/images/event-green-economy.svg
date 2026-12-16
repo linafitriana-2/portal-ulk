@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustrasi kampus Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#184638"/>
+      <stop offset="1" stop-color="#0A2733"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  
+    <circle cx="970" cy="130" r="160" fill="#FEC73F" opacity="0.17"/>
+    <circle cx="970" cy="130" r="86" fill="#FEC73F" opacity="0.9"/>
+    <path d="M0 580C210 528 410 566 600 584C800 604 980 540 1200 578V675H0Z" fill="#072820"/>
+    <g transform="translate(170 150)">
+      <path d="M170 0C82 98 46 204 82 326C118 438 200 474 246 474C292 474 374 438 410 326C446 204 410 98 322 0C286 66 216 66 170 0Z" fill="#A9D3B0"/>
+      <path d="M226 470V150M226 250c-46-10-80-40-100-78M226 324c52-12 88-44 106-84M226 388c-36-6-64-24-84-50" fill="none" stroke="#24624E" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="470" cy="200" r="78" fill="none" stroke="#FEC73F" stroke-width="6"/>
+      <text x="470" y="216" text-anchor="middle" fill="#FEC73F" font-family="Georgia, serif" font-size="60" font-weight="700">Rp</text>
+      <path d="M470 278v54M430 332h80" stroke="#FEC73F" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(710 250)">
+      <rect x="0" y="0" width="360" height="230" rx="16" fill="#0A2F3B" stroke="#B0C9E8" stroke-opacity="0.25" stroke-width="3"/>
+      <path d="M40 170l70-64 54 34 72-86 58 46 34-28" fill="none" stroke="#FEC73F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="40" cy="170" r="7" fill="#FEC73F"/><circle cx="236" cy="54" r="7" fill="#FEC73F"/>
+      <g fill="#A9D3B0" opacity="0.6">
+        <rect x="40" y="196" width="96" height="8" rx="4"/><rect x="152" y="196" width="56" height="8" rx="4"/>
+      </g>
+    </g>
+    <g transform="translate(1050 450) scale(1.35)">
+      <rect x="-5" y="0" width="10" height="68" rx="4" fill="#05221C"/>
+      <circle cx="0" cy="-12" r="34" fill="#2B7A5F"/>
+      <circle cx="-24" cy="10" r="24" fill="#2B7A5F" opacity="0.9"/>
+      <circle cx="24" cy="8" r="26" fill="#2B7A5F" opacity="0.85"/>
+    </g>
+    <g><rect x="80" y="574" width="262" height="34" rx="17" fill="#FEC73F"/>
+    <text x="101" y="597" fill="#00152A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">18 JAN 2027 · AULA FEB</text></g>
+  
+  <g opacity="0.88">
+    <circle cx="76" cy="66" r="24" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+    <path d="M64 66l12-6 12 6-12 6-12-6Z" fill="#FEC73F"/>
+    <path d="M68 70v7c5 4 11 4 16 0v-7" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="112" y="62" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">KULIAH UMUM EKONOMI HIJAU</text>
+    <text x="112" y="82" fill="#FEC73F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">AGENDA KAMPUS · 2027</text>
+  </g>
+</svg>

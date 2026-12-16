@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustrasi kampus Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2035"/>
+      <stop offset="1" stop-color="#184A4B"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  
+    <circle cx="930" cy="150" r="170" fill="#7FC8BE" opacity="0.13"/>
+    <g transform="translate(740 130)">
+      <rect x="0" y="70" width="280" height="250" rx="40" fill="#0B3140" stroke="#7FC8BE" stroke-width="4"/>
+      <rect x="34" y="110" width="212" height="112" rx="26" fill="#061B28"/>
+      <circle cx="98" cy="166" r="26" fill="#FEC73F"/>
+      <circle cx="182" cy="166" r="26" fill="#FEC73F"/>
+      <rect x="98" y="250" width="84" height="22" rx="11" fill="#7FC8BE"/>
+      <path d="M140 70V26M108 26h64" stroke="#7FC8BE" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="140" cy="22" r="12" fill="#FEC73F"/>
+      <path d="M-36 140v76M316 140v76" stroke="#7FC8BE" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="-42" cy="226" r="18" fill="#FEC73F" opacity="0.85"/>
+      <circle cx="322" cy="226" r="18" fill="#FEC73F" opacity="0.85"/>
+    </g>
+    <g transform="translate(120 210)" fill="none" stroke="#FEC73F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+      <circle cx="130" cy="130" r="86"/>
+      <circle cx="130" cy="130" r="36"/>
+      <path d="M130 20v34M130 206v34M20 130h34M206 130h34M52 52l24 24M184 184l24 24M208 52l-24 24M76 184l-24 24"/>
+    </g>
+    <g fill="#7FC8BE" opacity="0.7">
+      <circle cx="470" cy="120" r="6"/><circle cx="520" cy="500" r="7"/><circle cx="640" cy="560" r="5"/>
+      <rect x="450" y="530" width="14" height="14" rx="4"/>
+    </g>
+    <path d="M0 620C230 564 440 600 650 622C850 642 1030 586 1200 604V675H0Z" fill="#05232A"/>
+    <g><rect x="80" y="574" width="182" height="34" rx="17" fill="#FEC73F"/>
+    <text x="101" y="597" fill="#00152A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">JUARA NASIONAL</text></g>
+  
+  <g opacity="0.88">
+    <circle cx="76" cy="66" r="24" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+    <path d="M64 66l12-6 12 6-12 6-12-6Z" fill="#FEC73F"/>
+    <path d="M68 70v7c5 4 11 4 16 0v-7" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="112" y="62" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">UNIVERSITAS LENTERA KHATULISTIWA</text>
+    <text x="112" y="82" fill="#FEC73F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">KEMAHASISWAAN · ROBOTIKA</text>
+  </g>
+</svg>

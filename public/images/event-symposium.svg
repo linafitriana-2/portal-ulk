@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustrasi kampus Universitas Lentera Khatulistiwa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2640"/>
+      <stop offset="1" stop-color="#00152A"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  
+    <circle cx="980" cy="140" r="170" fill="#FEC73F" opacity="0.16"/>
+    <g transform="translate(150 190)">
+      <rect x="0" y="0" width="520" height="320" rx="18" fill="#0B2E4A" stroke="#B0C9E8" stroke-opacity="0.28" stroke-width="3"/>
+      <rect x="38" y="38" width="444" height="210" rx="10" fill="#061D31"/>
+      <g fill="none" stroke="#FEC73F" stroke-width="3">
+        <path d="M80 182c42-60 92-88 150-72 58 16 80 68 142 44 34-14 58-36 70-62"/>
+        <path d="M80 88c50 36 88 54 150 40 66-16 96-54 142-40 30 10 50 24 70 44"/>
+      </g>
+      <g fill="#FEC73F">
+        <circle cx="80" cy="182" r="8"/><circle cx="230" cy="110" r="9"/><circle cx="372" cy="154" r="9"/><circle cx="442" cy="92" r="8"/>
+      </g>
+      <g fill="#B0C9E8" opacity="0.35">
+        <rect x="80" y="268" width="108" height="14" rx="7"/><rect x="206" y="268" width="76" height="14" rx="7"/>
+        <rect x="300" y="268" width="128" height="14" rx="7"/>
+      </g>
+    </g>
+    <g transform="translate(720 240)">
+      <circle cx="150" cy="150" r="128" fill="none" stroke="#FEC73F" stroke-width="4" opacity="0.6"/>
+      <circle cx="150" cy="150" r="92" fill="none" stroke="#7FC8BE" stroke-width="4" opacity="0.7"/>
+      <circle cx="150" cy="150" r="54" fill="#FEC73F"/>
+      <path d="M132 150l14 14 28-30" fill="none" stroke="#00152A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#FEC73F"><circle cx="150" cy="22" r="9"/><circle cx="278" cy="150" r="9"/><circle cx="150" cy="278" r="9"/><circle cx="22" cy="150" r="9"/></g>
+    </g>
+    <g><rect x="80" y="574" width="342" height="34" rx="17" fill="#FEC73F"/>
+    <text x="101" y="597" fill="#00152A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">20 DES 2026 · AUDITORIUM UTAMA</text></g>
+  
+  <g opacity="0.88">
+    <circle cx="76" cy="66" r="24" fill="#00152A" stroke="#FEC73F" stroke-width="2"/>
+    <path d="M64 66l12-6 12 6-12 6-12-6Z" fill="#FEC73F"/>
+    <path d="M68 70v7c5 4 11 4 16 0v-7" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="112" y="62" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">SIMPOSIUM NASIONAL</text>
+    <text x="112" y="82" fill="#FEC73F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">AGENDA KAMPUS · 2026</text>
+  </g>
+</svg>
