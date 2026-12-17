@@ -151,10 +151,10 @@ class AdminContentManagementTest extends TestCase
         }
     }
 
-    public function test_admin_can_upload_replace_and_delete_facility_image_on_configured_disk(): void
+    public function test_admin_can_upload_replace_and_delete_facility_image_on_default_disk(): void
     {
         Storage::fake('portal-test');
-        config()->set('portal.uploads.disk', 'portal-test');
+        config()->set('filesystems.default', 'portal-test');
         config()->set('portal.uploads.directory', 'uploads-test');
 
         $admin = User::factory()->admin()->create();

@@ -5,6 +5,7 @@ namespace App\Support;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
+use RuntimeException;
 
 class ImageUploader
 {
@@ -12,8 +13,15 @@ class ImageUploader
     {
         $directory = trim((string) config('portal.uploads.directory', 'portal'), '/');
         $folder = trim($folder, '/');
+        $targetDirectory = trim($directory.'/'.$folder, '/');
 
-        return $file->store($directory.'/'.$folder, config('portal.uploads.disk'));
+        $storedPath = $file->store($targetDirectory, config('filesystems.default'));
+
+        if (! is_string($storedPath) || $storedPath === '') {
+            throw new RuntimeException('Gagal menyimpan berkas gambar ke penyimpanan.');
+        }
+
+        return $storedPath;
     }
 
     public function delete(?string $path): void
@@ -22,10 +30,11 @@ class ImageUploader
             return;
         }
 
-        $disk = Storage::disk(config('portal.uploads.disk'));
+        $normalizedPath = trim((string) $path);
+        $disk = Storage::disk(config('filesystems.default'));
 
-        if ($disk->exists($path)) {
-            $disk->delete($path);
+        if ($disk->exists($normalizedPath)) {
+            $disk->delete($normalizedPath);
         }
     }
 
@@ -49,8 +58,13 @@ class ImageUploader
 
     private function isManagedPath(?string $path): bool
     {
-        return is_string($path)
-            && $path !== ''
-            && ! Str::startsWith($path, ['images/', 'http://', 'https://']);
+        if (! is_string($path)) {
+            return false;
+        }
+
+        $normalizedPath = trim($path);
+
+        return $normalizedPath !== ''
+            && ! Str::startsWith($normalizedPath, ['images/', 'http://', 'https://', '/']);
     }
 }

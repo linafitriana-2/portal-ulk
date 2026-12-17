@@ -7,7 +7,6 @@ return [
     ],
 
     'uploads' => [
-        'disk' => env('PORTAL_UPLOAD_DISK', 'public'),
         'directory' => env('PORTAL_UPLOAD_DIRECTORY', 'portal'),
     ],
 ];

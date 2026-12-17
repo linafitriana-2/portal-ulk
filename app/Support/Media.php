@@ -9,18 +9,25 @@ class Media
 {
     public static function url(?string $path): ?string
     {
-        if ($path === null || trim($path) === '') {
+        if ($path === null) {
             return null;
         }
 
-        if (Str::startsWith($path, ['http://', 'https://', '/'])) {
-            return $path;
+        $normalizedPath = trim($path);
+
+        if ($normalizedPath === '') {
+            return null;
         }
 
-        if (Str::startsWith($path, 'images/')) {
-            return asset($path);
+        if (Str::startsWith($normalizedPath, ['http://', 'https://', '/'])) {
+            return $normalizedPath;
         }
 
-        return Storage::disk(config('portal.uploads.disk'))->url($path);
+        if (Str::startsWith($normalizedPath, 'images/')) {
+            // Aset contoh bawaan aplikasi (bukan hasil unggahan) tetap dilayani dari public/.
+            return asset($normalizedPath);
+        }
+
+        return Storage::url($normalizedPath);
     }
 }
